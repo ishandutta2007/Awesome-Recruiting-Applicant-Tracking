@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#c084fc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0.3" />
+      <animate attributeName="x1" values="0%;-50%;0%" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;50%;100%" dur="10s" repeatCount="indefinite" />
+    </linearGradient>
+    
+    <!-- Pulse animation for dots -->
+    <radialGradient id="dotGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:0" />
+      <animate attributeName="r" values="50%;100%;50%" dur="3s" repeatCount="indefinite" />
+    </radialGradient>
+    
+    <!-- Particle animation -->
+    <style>
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.6; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-300px) scale(0.5); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.8; }
+      }
+      @keyframes flow {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      .particle { animation: floatUp 8s infinite ease-in; }
+      .pulse-ring { animation: pulse 4s infinite ease-in-out; }
+      .flow-line { animation: flow 12s infinite linear; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(96,165,250,0.03)" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)" />
+  
+  <!-- Animated flowing lines in background -->
+  <g opacity="0.15">
+    <path d="M -100 50 Q 200 20 500 80 Q 800 140 1100 60 Q 1400 -20 1700 50" 
+          fill="none" stroke="url(#flowGradient)" stroke-width="2" class="flow-line" />
+    <path d="M -100 150 Q 200 180 500 120 Q 800 60 1100 140 Q 1400 220 1700 160" 
+          fill="none" stroke="url(#flowGradient)" stroke-width="1.5" class="flow-line" style="animation-delay: -4s;" />
+    <path d="M -100 250 Q 200 280 500 220 Q 800 160 1100 240 Q 1400 320 1700 260" 
+          fill="none" stroke="url(#flowGradient)" stroke-width="1" class="flow-line" style="animation-delay: -8s;" />
+  </g>
+  
+  <!-- Floating particles -->
+  <g class="particles">
+    <circle cx="100" cy="280" r="3" fill="#60a5fa" class="particle" style="animation-delay: 0s; animation-duration: 10s;" />
+    <circle cx="200" cy="290" r="2" fill="#a78bfa" class="particle" style="animation-delay: 1s; animation-duration: 12s;" />
+    <circle cx="300" cy="270" r="4" fill="#f472b6" class="particle" style="animation-delay: 2s; animation-duration: 9s;" />
+    <circle cx="400" cy="285" r="2" fill="#60a5fa" class="particle" style="animation-delay: 3s; animation-duration: 11s;" />
+    <circle cx="500" cy="275" r="3" fill="#a78bfa" class="particle" style="animation-delay: 4s; animation-duration: 10s;" />
+    <circle cx="600" cy="290" r="2" fill="#f472b6" class="particle" style="animation-delay: 5s; animation-duration: 13s;" />
+    <circle cx="700" cy="280" r="4" fill="#60a5fa" class="particle" style="animation-delay: 6s; animation-duration: 8s;" />
+    <circle cx="800" cy="285" r="2" fill="#a78bfa" class="particle" style="animation-delay: 7s; animation-duration: 11s;" />
+    <circle cx="900" cy="275" r="3" fill="#f472b6" class="particle" style="animation-delay: 8s; animation-duration: 10s;" />
+    <circle cx="1000" cy="285" r="2" fill="#60a5fa" class="particle" style="animation-delay: 9s; animation-duration: 12s;" />
+    <circle cx="1100" cy="280" r="3" fill="#a78bfa" class="particle" style="animation-delay: 10s; animation-duration: 9s;" />
+  </g>
+  
+  <!-- Pulsing rings -->
+  <g>
+    <circle cx="150" cy="150" r="30" fill="url(#dotGradient)" class="pulse-ring" style="animation-delay: 0s;" />
+    <circle cx="1050" cy="150" r="25" fill="url(#dotGradient)" class="pulse-ring" style="animation-delay: 1.5s;" />
+    <circle cx="600" cy="80" r="20" fill="url(#dotGradient)" class="pulse-ring" style="animation-delay: 0.5s;" />
+    <circle cx="300" cy="200" r="15" fill="url(#dotGradient)" class="pulse-ring" style="animation-delay: 1s;" />
+    <circle cx="900" cy="200" r="15" fill="url(#dotGradient)" class="pulse-ring" style="animation-delay: 2s;" />
+  </g>
+  
+  <!-- Connecting lines between nodes (subtle network effect) -->
+  <g stroke="rgba(96,165,250,0.1)" stroke-width="0.5" fill="none">
+    <line x1="150" y1="150" x2="300" y2="200" />
+    <line x1="150" y1="150" x2="600" y2="80" />
+    <line x1="600" y1="80" x2="900" y2="200" />
+    <line x1="600" y1="80" x2="1050" y2="150" />
+    <line x1="900" y1="200" x2="1050" y2="150" />
+    <line x1="300" y1="200" x2="600" y2="80" />
+  </g>
+  
+  <!-- Decorative geometric shapes -->
+  <g opacity="0.08">
+    <polygon points="100,100 140,120 120,160 80,140" fill="#60a5fa" />
+    <polygon points="1100,100 1060,120 1080,160 1120,140" fill="#a78bfa" />
+    <polygon points="100,200 130,190 110,230 80,220" fill="#f472b6" />
+    <polygon points="1100,200 1070,190 1090,230 1120,220" fill="#60a5fa" />
+    <circle cx="600" cy="220" r="40" fill="none" stroke="#60a5fa" stroke-width="1" stroke-dasharray="5,5" />
+  </g>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g>
+    <!-- Title with gradient -->
+    <text x="600" y="130" 
+          text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="48" 
+          font-weight="800" 
+          fill="url(#titleGradient)"
+          letter-spacing="-1.5px"
+          dominant-baseline="middle">
+      Awesome Recruiting &amp; Applicant Tracking
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" 
+          text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="18" 
+          font-weight="400" 
+          fill="url(#subtitleGradient)"
+          letter-spacing="0.5px"
+          dominant-baseline="middle">
+      Curated SaaS Platforms &amp; Open-Source ATS Projects for Modern Hiring Teams
+    </text>
+    
+    <!-- Divider line -->
+    <line x1="400" y1="210" x2="800" y2="210" 
+          stroke="url(#subtitleGradient)" 
+          stroke-width="2" 
+          stroke-linecap="round" 
+          opacity="0.6" />
+    
+    <!-- Tag badges -->
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+      <rect x="500" y="225" width="80" height="24" rx="12" fill="rgba(96,165,250,0.2)" stroke="#60a5fa" stroke-width="1" />
+      <text x="540" y="242" text-anchor="middle" fill="#60a5fa" dominant-baseline="middle">SaaS</text>
+      
+      <rect x="590" y="225" width="100" height="24" rx="12" fill="rgba(167,139,250,0.2)" stroke="#a78bfa" stroke-width="1" />
+      <text x="640" y="242" text-anchor="middle" fill="#a78bfa" dominant-baseline="middle">Open Source</text>
+      
+      <rect x="700" y="225" width="100" height="24" rx="12" fill="rgba(244,114,182,0.2)" stroke="#f472b6" stroke-width="1" />
+      <text x="750" y="242" text-anchor="middle" fill="#f472b6" dominant-baseline="middle">AI-Powered</text>
+    </g>
+  </g>
+</svg>
