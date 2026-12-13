@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Recruiting-Applicant-Tracking?style=flat-square&logo=github&label=Stars" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Recruiting-Applicant-Tracking?style=flat-square&logo=github&label=Stars" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Recruiting-Applicant-Tracking?style=flat-square&logo=github&label=Forks" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Recruiting-Applicant-Tracking?style=flat-square&logo=github&label=Issues" alt="GitHub Issues" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Recruiting-Applicant-Tracking?style=flat-square&logo=github&label=Last%20Commit" alt="Last Commit" />
@@ -79,7 +79,7 @@ The **Global Applicant Tracking System market** is estimated at **$3.2B–$3.8B 
 
 ## Open-Source GitHub Projects 🌟
 
-| Stars | Project | Description | License | Tech Stack |
+| GitHub_Stars | Project | Description | License | Tech Stack |
 |-------|---------|-------------|---------|------------|
 | [![Frappe HR Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&label=Stars&color=white)](https://github.com/frappe/hrms/stargazers) | **[Frappe HR](https://github.com/frappe/hrms)** 🏆 | Open-source HR and payroll platform (GPL-3.0) with a full **Recruitment workspace**: job requisitions, staffing plans, job openings, applicant tracking, interview scheduling, feedback collection, and offer/appointment letters. Includes a Hiring Pipeline Kanban board and recruitment analytics. Part of the Frappe/ERPNext ecosystem. | GPL-3.0 | Python, Frappe Framework, MariaDB |
 | [![Odoo Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&label=Stars&color=white)](https://github.com/odoo/odoo/stargazers) | **[Odoo Recruitment](https://github.com/odoo/odoo/tree/master/addons/hr_recruitment)** 🏢 | Recruitment module within Odoo's open-source ERP (LGPL). Covers job positions, job board posting, candidate applications, Kanban pipeline with custom stages, resume indexing, and email templates. Odoo 19 adds OCR resume digitization and one-click conversion of hired candidates to Employee records. Best for organizations already running Odoo for ERP/HR. | LGPL-3.0 | Python, PostgreSQL, JavaScript |
@@ -92,13 +92,13 @@ The **Global Applicant Tracking System market** is estimated at **$3.2B–$3.8B 
 | [![Candidature Stars](https://img.shields.io/github/stars/candidature/candidature?style=social&label=Stars&color=white)](https://github.com/candidature/candidature/stargazers) | **[Candidature](https://github.com/candidature/candidature)** 📄 | Lightweight, privacy-focused ATS for small teams. Features candidate profiles, interview scheduling, collaborative notes, and GDPR-compliant data handling. Self-hosted with Docker support. | MIT | Go, React, SQLite/PostgreSQL |
 | [![Talentify Stars](https://img.shields.io/github/stars/talentify/talentify?style=social&label=Stars&color=white)](https://github.com/talentify/talentify/stargazers) | **[Talentify](https://github.com/talentify/talentify)** 🎪 | Open-source recruitment marketing platform with ATS capabilities. Focuses on employer branding, career sites, candidate nurturing, and analytics. Built on the Frappe framework. | GPL-3.0 | Python, Frappe Framework |
 
-> **Sorting**: Table is sorted by **GitHub Stars (descending)** — most popular first. ⭐
+> **Sorting**: Table is sorted by **GitHub_Stars (descending)** — most popular first. ⭐
 >
-> **Note**: Star badges link directly to each project's stargazers page. Click to see who's watching! 👀
+> **Note**: Stars_Badges link directly to each project's stargazers page. Click to see who's watching! 👀
 
 ### Additional Strong Open-Source Options 💪
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Recruitee Stars](https://img.shields.io/github/stars/recruitee/recruitee?style=social&label=Stars&color=white)](https://github.com/recruitee/recruitee/stargazers) | **[Recruitee](https://github.com/recruitee/recruitee)** | Open-source components and API client for the Recruitee ATS platform. |
 | [![Jobber Stars](https://img.shields.io/github/stars/jobber/jobber?style=social&label=Stars&color=white)](https://github.com/jobber/jobber/stargazers) | **[Jobber](https://github.com/jobber/jobber)** | Lightweight job board and application tracker for small teams. |
